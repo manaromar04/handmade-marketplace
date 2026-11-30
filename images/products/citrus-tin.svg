@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3B2F2A" opacity=".06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#F4EADB"/>
+<rect width="600" height="600" fill="url(#dots)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300.0" cy="516.0" rx="180.0" ry="21.000000000000004" fill="#3B2F2A" opacity=".10"/>
+
+<ellipse cx="300" cy="400" rx="140" ry="45" fill="#A9ADB4"/>
+<rect x="160" y="300" width="280" height="100" fill="#C3C7CD"/>
+<ellipse cx="300" cy="300" rx="140" ry="45" fill="#D7DADF"/>
+<ellipse cx="300" cy="300" rx="125" ry="38" fill="#F7C873"/>
+<rect x="170" y="330" width="260" height="46" fill="#FBF7F1"/>
+<text x="300" y="361" font-family="Georgia, serif" font-size="22" text-anchor="middle" fill="#3B2F2A">citrus &amp; bergamot</text>
+<g transform="translate(300 290) scale(0.7)"><ellipse cx="0" cy="-6" rx="34" ry="44" fill="#FFD27A" opacity=".35"/><path d="M0 -50 C18 -25 20 0 0 12 C-20 0 -18 -25 0 -50 Z" fill="#F5A623"/><path d="M0 -30 C9 -15 9 0 0 6 C-9 0 -9 -15 0 -30 Z" fill="#FFE9A8"/><line x1="0" y1="8" x2="0" y2="22" stroke="#3B2F2A" stroke-width="3"/></g>
+<g transform="translate(410 170) rotate(25)"><ellipse cx="0" cy="0" rx="135" ry="42" fill="#C3C7CD"/><ellipse cx="0" cy="-8" rx="135" ry="42" fill="#DDE0E4"/><circle cx="0" cy="-8" r="22" fill="#F29D38"/><path d="M0 -30 v44 M-22 -8 h44 M-15 -24 l30 32 M15 -24 l-30 32" stroke="#FFD08A" stroke-width="3"/></g>
+</svg>

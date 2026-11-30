@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3B2F2A" opacity=".06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#F1E4E0"/>
+<rect width="600" height="600" fill="url(#dots)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300.0" cy="516.0" rx="180.0" ry="21.000000000000004" fill="#3B2F2A" opacity=".10"/>
+
+<ellipse cx="300" cy="350" rx="120" ry="125" fill="none" stroke="#9A9BA5" stroke-width="30"/>
+<ellipse cx="300" cy="350" rx="120" ry="125" fill="none" stroke="#D7D8DE" stroke-width="20"/>
+<path d="M200 300 Q215 255 260 238" stroke="#fff" stroke-width="6" fill="none" opacity=".8" stroke-linecap="round"/>
+<path d="M265 232 L300 180 L335 232 Z" fill="#A9A9B2"/>
+<polygon points="300,130 345,170 330,225 270,225 255,170" fill="#F2A7B5" stroke="#C9717F" stroke-width="4"/>
+<polygon points="300,130 320,175 300,225 280,175" fill="#F9C9D2" opacity=".9"/>
+<circle cx="285" cy="160" r="6" fill="#fff"/>
+</svg>

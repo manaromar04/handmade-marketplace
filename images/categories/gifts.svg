@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3B2F2A" opacity=".06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#EED6C4"/>
+<rect width="600" height="600" fill="url(#dots)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300.0" cy="516.0" rx="180.0" ry="21.000000000000004" fill="#3B2F2A" opacity=".10"/>
+
+<rect x="160" y="250" width="280" height="220" rx="10" fill="#C2643C"/>
+<rect x="145" y="210" width="310" height="60" rx="10" fill="#A9532F"/>
+<rect x="282" y="210" width="36" height="260" fill="#C9A24B"/>
+<rect x="145" y="228" width="310" height="0" fill="#C9A24B"/>
+<path d="M300 210 C250 140 190 160 220 205 C235 225 280 215 300 210 Z" fill="#C9A24B" stroke="#A8822F" stroke-width="3"/>
+<path d="M300 210 C350 140 410 160 380 205 C365 225 320 215 300 210 Z" fill="#C9A24B" stroke="#A8822F" stroke-width="3"/>
+<circle cx="300" cy="210" r="16" fill="#A8822F"/>
+<rect x="340" y="320" width="90" height="62" rx="4" fill="#FBF7F1" transform="rotate(8 385 351)"/>
+<path d="M352 342 q20 -8 34 4 t30 2 M352 360 q20 -6 50 0" stroke="#3B2F2A" stroke-width="2" fill="none" transform="rotate(8 385 351)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3B2F2A" opacity=".06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#E7EBE2"/>
+<rect width="600" height="600" fill="url(#dots)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300.0" cy="516.0" rx="180.0" ry="21.000000000000004" fill="#3B2F2A" opacity=".10"/>
+
+<circle cx="300" cy="170" r="62" fill="none" stroke="#C9A24B" stroke-width="12"/>
+<circle cx="300" cy="170" r="62" fill="none" stroke="#E9D08A" stroke-width="3"/>
+<rect x="282" y="225" width="36" height="28" rx="6" fill="#B58A3A"/>
+<ellipse cx="300" cy="250" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 250)"/><ellipse cx="300" cy="266" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 266)"/><ellipse cx="300" cy="282" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 282)"/><ellipse cx="300" cy="298" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 298)"/><ellipse cx="300" cy="314" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 314)"/><ellipse cx="300" cy="330" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 330)"/><ellipse cx="300" cy="346" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 346)"/><ellipse cx="300" cy="362" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 362)"/><ellipse cx="300" cy="378" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 378)"/><ellipse cx="300" cy="394" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 394)"/><ellipse cx="300" cy="410" rx="16" ry="14" fill="#A9643A" transform="rotate(-20 300 410)"/><ellipse cx="300" cy="426" rx="16" ry="14" fill="#8A4E2B" transform="rotate(20 300 426)"/>
+<path d="M285 430 L280 480 M300 432 L300 486 M315 430 L320 480" stroke="#8A4E2B" stroke-width="9" stroke-linecap="round"/>
+<rect x="280" y="420" width="40" height="22" rx="5" fill="#B58A3A"/>
+</svg>

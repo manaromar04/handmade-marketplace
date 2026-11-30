@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3B2F2A" opacity=".06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#F3E4D7"/>
+<rect width="600" height="600" fill="url(#dots)"/>
+<rect width="600" height="600" fill="url(#glow)"/>
+<ellipse cx="300.0" cy="516.0" rx="180.0" ry="21.000000000000004" fill="#3B2F2A" opacity=".10"/>
+
+<rect x="140" y="200" width="320" height="270" rx="16" fill="#C9A67A"/>
+<rect x="155" y="215" width="290" height="240" rx="12" fill="#E8D7BD"/>
+<g transform="translate(300 270)"><rect x="-70" y="-40" width="140" height="80" rx="18" fill="#D9B38C"/><rect x="-70" y="-40" width="140" height="80" rx="18" fill="none" stroke="#00000022" stroke-width="3"/><rect x="-14" y="-40" width="28" height="80" fill="#E9DFCB"/><text x="0" y="6" font-family="Georgia, serif" font-size="16" text-anchor="middle" fill="#3B2F2A">OUD</text></g><g transform="translate(300 345)"><rect x="-70" y="-40" width="140" height="80" rx="18" fill="#F2C6C0"/><rect x="-70" y="-40" width="140" height="80" rx="18" fill="none" stroke="#00000022" stroke-width="3"/><rect x="-14" y="-40" width="28" height="80" fill="#E9DFCB"/><text x="0" y="6" font-family="Georgia, serif" font-size="16" text-anchor="middle" fill="#3B2F2A">ROSE</text></g><g transform="translate(300 420)"><rect x="-70" y="-40" width="140" height="80" rx="18" fill="#F4EEE2"/><rect x="-70" y="-40" width="140" height="80" rx="18" fill="none" stroke="#00000022" stroke-width="3"/><rect x="-14" y="-40" width="28" height="80" fill="#E9DFCB"/><text x="0" y="6" font-family="Georgia, serif" font-size="16" text-anchor="middle" fill="#3B2F2A">PURE</text></g>
+<path d="M420 150 c18 -40 60 -30 50 10 M420 150 c-30 -36 -70 -10 -40 20" stroke="#9DB09A" stroke-width="8" fill="none"/>
+</svg>
