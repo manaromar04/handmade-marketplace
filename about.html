@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+  <main class="container">
+    <section class="page-head"><h1>About Hirfa</h1><p>حِرفة means "craft" in Arabic.</p></section>
+    <div class="about-grid">
+      <div class="card">
+        <h2>Our idea</h2>
+        <p>Handmade products are often sold through social media messages, with no catalogue, no stock information and no reviews.
+           Hirfa gives independent makers a proper shop: customers can browse by category, search with everyday language,
+           order in a few clicks and leave honest reviews.</p>
+        <h2>What you can do</h2>
+        <ul>
+          <li>Browse, search, filter and sort products loaded live from the database</li>
+          <li>Use Smart Search to combine keywords, price range, category, stock and rating</li>
+          <li>Create an account, add products to your cart and check out</li>
+          <li>Track your orders and cancel an order while it is still pending</li>
+          <li>Rate and review products, and edit or delete your own reviews</li>
+          <li>Admins manage products, orders and reviews, and follow sales on the analytics dashboard</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>About this project</h2>
+        <p>Built for <b>INT424</b> at Ajman University by <b>Manar Omar</b> (202311439).</p>
+        <h3>Technologies</h3>
+        <ul class="tech-list">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Supabase (PostgreSQL)</li><li>Supabase Auth</li>
+          <li>Supabase REST API</li><li>Row Level Security</li><li>Chart.js</li><li>GitHub</li><li>GitHub Pages</li>
+        </ul>
+        <p class="muted">The makers and sample customers on this site are fictional test data.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+</body>
+</html>

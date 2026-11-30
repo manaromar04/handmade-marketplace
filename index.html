@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Made by hand.<br><em>Made to keep.</em></h1>
+          <p>Hirfa (حِرفة, "craft") brings together independent UAE makers: hand-forged jewelry,
+             wheel-thrown pottery, small-batch candles and gifts with a story.</p>
+          <div class="hero-actions">
+            <a class="btn" href="products.html">Shop the collection</a>
+            <a class="btn btn-outline" href="search.html">Try Smart Search</a>
+          </div>
+          <div class="hero-stats">
+            <div><b id="stat-products">–</b><span>handmade products</span></div>
+            <div><b id="stat-makers">–</b><span>independent makers</span></div>
+            <div><b id="stat-rating">–</b><span>average rating</span></div>
+          </div>
+        </div>
+        <div class="hero-img"><img src="images/hero.svg" alt="A collection of handmade pieces: a macramé hanging, a vase, a candle and a basket"></div>
+      </div>
+    </section>
+
+    <section class="block container">
+      <div class="section-title"><h2>Shop by category</h2><a href="products.html">View all →</a></div>
+      <div class="cat-grid" id="category-grid"><div class="loading">Loading categories…</div></div>
+    </section>
+
+    <section class="block container">
+      <div class="section-title"><h2>Top rated by customers</h2><a href="products.html">Shop all →</a></div>
+      <div class="product-grid" id="featured-grid"><div class="loading">Loading products…</div></div>
+    </section>
+
+    <section class="block container">
+      <div class="section-title"><h2>New from our makers</h2></div>
+      <div class="product-grid" id="new-grid"><div class="loading">Loading products…</div></div>
+    </section>
+
+    <section class="block container">
+      <h2>How Hirfa works</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Discover</h3><p class="muted">Browse by category or describe what you want in Smart Search.</p></div>
+        <div class="step"><b>2</b><h3>Order</h3><p class="muted">Create an account, add pieces to your cart and check out in a minute.</p></div>
+        <div class="step"><b>3</b><h3>Review</h3><p class="muted">Rate what you bought, so other customers can find the best makers.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/home.js"></script>
+</body>
+</html>

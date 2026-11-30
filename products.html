@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+
+  <main class="container">
+    <section class="page-head">
+      <h1>Shop handmade</h1>
+      <p>Every product below is loaded live from the Supabase database.</p>
+    </section>
+
+    <div class="toolbar">
+      <input type="search" id="search-box" placeholder="Search products by name…" aria-label="Search products by name">
+      <select id="sort-select" aria-label="Sort products">
+        <option value="newest">Sort: newest</option>
+        <option value="price_asc">Price: low to high</option>
+        <option value="price_desc">Price: high to low</option>
+        <option value="name">Name: A–Z</option>
+      </select>
+    </div>
+    <div class="chips" id="category-chips"><button class="chip active" data-id="">All</button></div>
+    <p class="result-count" id="result-count"></p>
+    <div class="product-grid" id="product-grid"><div class="loading">Loading products…</div></div>
+    <p class="center muted" style="margin:2rem 0 3rem">Looking for something specific? <a href="search.html">Use Smart Search</a> to combine keywords, price, stock and rating.</p>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/products.js"></script>
+</body>
+</html>
