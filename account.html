@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My account · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="account">
+
+  <main class="container">
+    <section class="page-head"><h1>My account</h1><p id="account-email"></p></section>
+    <div class="two-col">
+      <div>
+        <h2>My orders</h2>
+        <div id="orders-list"><div class="loading">Loading your orders…</div></div>
+      </div>
+      <aside>
+        <form class="card" id="profile-form">
+          <h2>Profile</h2>
+          <div id="profile-message"></div>
+          <div class="form-row"><label for="p-name">Full name</label><input id="p-name" maxlength="100" required></div>
+          <div class="form-row"><label for="p-phone">Phone</label><input id="p-phone" type="tel" maxlength="20"></div>
+          <button class="btn btn-block" type="submit">Save changes</button>
+        </form>
+        <div class="card" style="margin-top:1rem">
+          <h2>My reviews</h2>
+          <div id="my-reviews"><div class="loading">Loading…</div></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/account.js"></script>
+</body>
+</html>

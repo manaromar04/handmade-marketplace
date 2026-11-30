@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+
+  <main class="container">
+    <section class="page-head"><h1>Checkout</h1><p id="checkout-user"></p></section>
+    <div class="two-col">
+      <form class="card" id="checkout-form" novalidate>
+        <h2>Delivery details</h2>
+        <div id="checkout-message"></div>
+        <div class="form-grid">
+          <div class="form-row"><label for="name">Full name</label><input id="name" autocomplete="name" maxlength="100"><div class="field-error" id="err-name"></div></div>
+          <div class="form-row"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel" placeholder="+971 50 123 4567" maxlength="20"><div class="field-error" id="err-phone"></div></div>
+        </div>
+        <div class="form-row"><label for="address">Address</label><input id="address" autocomplete="street-address" placeholder="Building, street, area" maxlength="255"><div class="field-error" id="err-address"></div></div>
+        <div class="form-row"><label for="city">Emirate</label>
+          <select id="city">
+            <option value="">Choose…</option>
+            <option>Abu Dhabi</option><option>Dubai</option><option>Sharjah</option><option>Ajman</option>
+            <option>Umm Al Quwain</option><option>Ras Al Khaimah</option><option>Fujairah</option>
+          </select><div class="field-error" id="err-city"></div></div>
+        <div class="alert alert-info">Payment is cash on delivery. (In a real store, a payment gateway would confirm the payment before the order is saved.)</div>
+        <button class="btn btn-block" type="submit" id="place-order">Place order</button>
+      </form>
+      <aside class="card" id="checkout-summary"><div class="loading">Loading…</div></aside>
+    </div>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/checkout.js"></script>
+</body>
+</html>
