@@ -5,7 +5,7 @@
 // What protects the data is Row Level Security (RLS) in database/database.sql.
 // Never put the service-role key or the database password in front-end code.
 
-const SUPABASE_URL = "YOUR_PROJECT_URL";
+const SUPABASE_URL = "https://orybdocmjfodvyzobwcr.supabase.co";
 const SUPABASE_ANON_KEY = "YOUR_ANON_PUBLIC_KEY";
 
 // Named supabaseClient because the CDN library already uses the global name "supabase"

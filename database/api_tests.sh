@@ -6,7 +6,7 @@
 # =====================================================================
 
 # ---- 0. Save the project URL and anon key in two variables (run once) ----
-URL="YOUR_PROJECT_URL/rest/v1"
+URL="https://orybdocmjfodvyzobwcr.supabase.co/rest/v1"
 KEY="YOUR_ANON_PUBLIC_KEY"
 
 # ---- 1. SELECT (GET): products with their category name (a JOIN) ----
