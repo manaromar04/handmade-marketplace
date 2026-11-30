@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Search · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="search">
+
+  <main class="container">
+    <section class="page-head">
+      <h1>Smart Search</h1>
+      <p>Describe what you want in plain words, or use the filters. The search runs inside the database.</p>
+    </section>
+
+    <section class="smart-box">
+      <h2>What are you looking for?</h2>
+      <p>Try price ranges ("under 150", "between 50 and 100"), a category, "in stock" or "4 stars".</p>
+      <form id="nl-form" class="nl-row">
+        <input type="text" id="nl-input" placeholder='e.g. "silver jewelry under 200 in stock"' aria-label="Describe what you want">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="examples" id="examples">
+        <button type="button">silver jewelry under 200</button>
+        <button type="button">candles between 40 and 90 in stock</button>
+        <button type="button">leather gifts</button>
+        <button type="button">4 stars decorations</button>
+        <button type="button">handmade gift under 100</button>
+      </div>
+    </section>
+
+    <form id="filter-form" class="card" style="margin-bottom:1.5rem">
+      <div class="filters">
+        <div class="wide"><label for="f-keywords">Keywords</label><input id="f-keywords" placeholder="silver, oud, leather…"></div>
+        <div><label for="f-category">Category</label><select id="f-category"><option value="">All</option></select></div>
+        <div><label for="f-min">Min price (AED)</label><input id="f-min" type="number" min="0" step="1"></div>
+        <div><label for="f-max">Max price (AED)</label><input id="f-max" type="number" min="0" step="1"></div>
+        <div><label for="f-rating">Min rating</label>
+          <select id="f-rating"><option value="">Any</option><option value="3">3★ and up</option><option value="4">4★ and up</option><option value="4.5">4.5★ and up</option></select></div>
+        <div><label for="f-sort">Sort by</label>
+          <select id="f-sort"><option value="relevance">Relevance</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="rating">Rating</option></select></div>
+        <div style="display:flex;align-items:end"><label class="check"><input type="checkbox" id="f-stock"> In stock only</label></div>
+        <div style="display:flex;align-items:end;gap:.5rem" class="wide">
+          <button class="btn btn-green" type="submit">Apply filters</button>
+          <button class="btn btn-outline" type="button" id="reset-btn">Reset</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="understood" id="understood"></div>
+    <p class="result-count" id="result-count"></p>
+    <div class="product-grid" id="results"></div>
+    <div style="height:3rem"></div>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/search.js"></script>
+</body>
+</html>

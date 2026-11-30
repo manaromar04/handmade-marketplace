@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin · Hirfa</title>
+  <meta name="description" content="Hirfa — a marketplace for handmade jewelry, decorations, candles, accessories and gifts.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+
+  <main class="container">
+    <section class="page-head"><h1>Admin</h1><p>Manage products, orders and reviews. Every change here is an INSERT, UPDATE or DELETE request that RLS allows only for admins.</p></section>
+    <div class="tabs" id="tabs">
+      <button class="active" data-tab="products">Products</button>
+      <button data-tab="orders">Orders</button>
+      <button data-tab="reviews">Reviews</button>
+    </div>
+
+    <section id="tab-products">
+      <form class="card" id="add-product-form" style="margin-bottom:1.2rem">
+        <h2>Add a product</h2>
+        <div id="add-message"></div>
+        <div class="filters">
+          <div class="wide"><label for="np-name">Name</label><input id="np-name" required maxlength="120"></div>
+          <div><label for="np-category">Category</label><select id="np-category" required></select></div>
+          <div><label for="np-price">Price (AED)</label><input id="np-price" type="number" min="1" step="0.01" required></div>
+          <div><label for="np-stock">Stock</label><input id="np-stock" type="number" min="0" step="1" required></div>
+          <div><label for="np-artisan">Maker</label><input id="np-artisan" required maxlength="80"></div>
+          <div class="wide"><label for="np-materials">Materials</label><input id="np-materials" maxlength="160"></div>
+          <div class="wide"><label for="np-image">Image</label><select id="np-image"></select></div>
+          <div class="wide" style="grid-column:1/-1"><label for="np-description">Description</label><textarea id="np-description" rows="2" required></textarea></div>
+          <div><button class="btn btn-green" type="submit">Add product</button></div>
+        </div>
+      </form>
+      <div class="table-wrap"><table>
+        <thead><tr><th></th><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Actions</th></tr></thead>
+        <tbody id="product-rows"><tr><td colspan="6" class="loading">Loading…</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section id="tab-orders" class="hidden">
+      <div class="table-wrap"><table>
+        <thead><tr><th>#</th><th>Date</th><th>Customer</th><th>City</th><th>Items</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="order-rows"></tbody>
+      </table></div>
+    </section>
+
+    <section id="tab-reviews" class="hidden">
+      <div class="table-wrap"><table>
+        <thead><tr><th>Product</th><th>Reviewer</th><th>Rating</th><th>Comment</th><th>Date</th><th></th></tr></thead>
+        <tbody id="review-rows"></tbody>
+      </table></div>
+    </section>
+    <div style="height:3rem"></div>
+  </main>
+
+  <!-- 1. Supabase library (must load before our code) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- 2. Shared code: client + helpers, header/footer, cart, login state -->
+  <script src="js/supabase-client.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <!-- 3. Code for this page -->
+  <script src="js/admin.js"></script>
+</body>
+</html>
