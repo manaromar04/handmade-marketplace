@@ -7,7 +7,7 @@
 
 # ---- 0. Save the project URL and anon key in two variables (run once) ----
 URL="https://orybdocmjfodvyzobwcr.supabase.co/rest/v1"
-KEY="YOUR_ANON_PUBLIC_KEY"
+KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9yeWJkb2NtamZvZHZ5em9id2NyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMzQ0OTMsImV4cCI6MjExMTYxMDQ5M30.yd_yNwRFfcabygiTlQKQsczJSMa25pgNVBwcg3yyUQc"
 
 # ---- 1. SELECT (GET): products with their category name (a JOIN) ----
 curl -s "$URL/product?select=product_id,name,price,stock,category(category_name)&order=product_id.asc&limit=5" \

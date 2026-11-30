@@ -6,7 +6,7 @@
 // Never put the service-role key or the database password in front-end code.
 
 const SUPABASE_URL = "https://orybdocmjfodvyzobwcr.supabase.co";
-const SUPABASE_ANON_KEY = "YOUR_ANON_PUBLIC_KEY";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9yeWJkb2NtamZvZHZ5em9id2NyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMzQ0OTMsImV4cCI6MjExMTYxMDQ5M30.yd_yNwRFfcabygiTlQKQsczJSMa25pgNVBwcg3yyUQc";
 
 // Named supabaseClient because the CDN library already uses the global name "supabase"
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
